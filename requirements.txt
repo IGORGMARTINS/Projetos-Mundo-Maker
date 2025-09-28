@@ -1,0 +1,6 @@
+import pygame  # Biblioteca para reprodução de áudio
+import os  # Para acessar arquivos no sistema
+import random  # Para escolher arquivos aleatórios
+import time  # Para controle do tempo de execução
+import threading  # Para permitir interrupção do áudio sem travar o programa
+import subprocess  # Para instalar automaticamente os pacotes, se necessário
